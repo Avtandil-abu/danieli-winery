@@ -85,21 +85,18 @@ const LuxuryDental = () => {
     ];
     const galleryData = [
         {
-            // წყვილი 1
-            before: "https://i.ibb.co/KchMKRvs/1235145-before.jpg",
-            after: "https://i.ibb.co/CKWqx2FQ/1235145-after.jpg",
+            before: "/gallery/a1.jpg",
+            after: "/gallery/a2.jpg",
             description: "Professional Transformation",
         },
         {
-            // წყვილი 2
-            before: "https://i.ibb.co/7xfSMLn0/arranging-dental-alignment-emax-zirconium-600nw-2488380191-copy.jpg",
-            after: "https://i.ibb.co/CshQzhPd/arranging-dental-alignment-emax-zirconium-600nw-2488380191-copy-after.jpg",
+            before: "/gallery/b1.jpg",
+            after: "/gallery/b2.jpg",
             description: "E-max Zirconium Alignment",
         },
         {
-            // წყვილი 3
-            before: "https://i.ibb.co/Xkx86p0m/Screen-Shot-2026-03-28-at-22-18-32.png",
-            after: "https://i.ibb.co/xqBPZfWG/Screen-Shot-2026-03-28-at-22-19-01.png",
+            before: "/gallery/c1.png",
+            after: "/gallery/c2.png",
             description: "Smile Design & Aesthetics",
         },
     ];
