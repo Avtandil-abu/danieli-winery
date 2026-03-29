@@ -95,8 +95,8 @@ const LuxuryDental = () => {
             description: "E-max Zirconium Alignment",
         },
         {
-            before: "/gallery/c1.png",
-            after: "/gallery/c2.png",
+            before: "/gallery/c1.jpg",
+            after: "/gallery/c2.jpg",
             description: "Smile Design & Aesthetics",
         },
     ];
