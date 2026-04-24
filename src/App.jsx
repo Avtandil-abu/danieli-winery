@@ -1,9 +1,9 @@
-import LuxuryDental from './LuxuryDental';
+import DanieliWinery from './DanieliWinery.jsx';
 
 function App() {
   return (
     <div className="App">
-      <LuxuryDental />
+      <DanieliWinery />
     </div>
   );
 }
