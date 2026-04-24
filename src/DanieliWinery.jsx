@@ -10,10 +10,30 @@ const DanieliWinery = () => {
     const [isChatOpen, setIsChatOpen] = useState(false);
 
     const wineCollection = [
-        { id: '01.', img: '/surati2.jpg', title: 'Saperavi Premium', desc: '18 months in oak barrels.' },
-        { id: '02.', img: '/surati3.jpg', title: 'Kisi Qvevri', desc: 'Traditional amber wine from Akhmeta.' },
-        { id: '03.', img: '/surati4.jpg', title: 'Napareuli Reserve', desc: 'The classic soul of Danieli cellar.' },
-        { id: '04.', img: '/surati5.jpg', title: 'Viking Heritage', desc: 'A blend of Nordic character and Georgian soil.' }
+        {
+            id: '01.',
+            img: '/surati2.jpg',
+            title: 'Mountain Saperavi',
+            desc: 'A bold expression of high-altitude terroir. Intense notes of black cherry and mountain berries with a robust, velvety structure.'
+        },
+        {
+            id: '02.',
+            img: '/surati4.jpg',
+            title: 'Kisi Dry White',
+            desc: 'Crafted from the rare Kisi grape. An elegant, aromatic wine featuring rich notes of dried apricot and wildflower honey.'
+        },
+        {
+            id: '03.',
+            img: '/surati3.jpg',
+            title: 'Napareuli Reserve',
+            desc: 'From the iconic Napareuli micro-zone. A complex bouquet of dark plums, spice, and tobacco with a smooth, lingering finish.'
+        },
+        {
+            id: '04.',
+            img: '/surati5.jpg',
+            title: 'Rkatsiteli Heritage',
+            desc: 'The true spirit of Georgian tradition. A crisp, vibrant white wine with refreshing profiles of green apple and citrus.'
+        }
     ];
 
     const sendEmail = (e) => {
